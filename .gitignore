@@ -1,0 +1,19 @@
+# Build output
+build/
+Debug/
+Release/
+
+# IDE
+.settings/
+.vscode/
+.idea/
+*.lst
+*.hex
+*.bin
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# CMake generated
+CMakePresets.json
